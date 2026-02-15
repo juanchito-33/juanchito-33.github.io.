@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mi página</title>
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    img {
+      max-width: 100%;
+      max-height: 100%;
+    }
+  </style>
+</head>
+<body>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxTKgD_S2lSBgxsU5bFlaEYO2jzLxj7VLPI7qyMqIqIBt-33AzG0i-HLLHfBRN0_Fh7qrxy8F6GdgX-Fc6Jr1edYyyzFIpDuVvkamTWzcr4f0Z&s&ec=121528435" alt="imagen">
+</body>
+</html>
